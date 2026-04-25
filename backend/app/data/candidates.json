@@ -1,0 +1,528 @@
+[
+  {
+    "id": "cand_001",
+    "name": "Alice Johnson",
+    "email": "alice.johnson@email.com",
+    "phone": "+1-555-0101",
+    "location": "San Francisco, CA",
+    "current_title": "Senior Full-Stack Engineer",
+    "experience_years": 8,
+    "skills": [
+      "Python",
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Node.js",
+      "PostgreSQL",
+      "AWS",
+      "Docker",
+      "Kubernetes"
+    ],
+    "summary": "Experienced full-stack engineer with strong background in scalable web applications and cloud infrastructure.",
+    "education": [
+      "BS Computer Science, UC Berkeley"
+    ],
+    "previous_roles": [
+      {
+        "company": "Tech Startup Inc",
+        "title": "Lead Engineer",
+        "years": "3"
+      },
+      {
+        "company": "CloudTech Solutions",
+        "title": "Senior Developer",
+        "years": "3"
+      },
+      {
+        "company": "DataFlow Systems",
+        "title": "Software Developer",
+        "years": "2"
+      }
+    ]
+  },
+  {
+    "id": "cand_002",
+    "name": "Bob Chen",
+    "email": "bob.chen@email.com",
+    "phone": "+1-555-0102",
+    "location": "Seattle, WA",
+    "current_title": "Backend Engineer",
+    "experience_years": 6,
+    "skills": [
+      "Python",
+      "Java",
+      "Go",
+      "PostgreSQL",
+      "MongoDB",
+      "Kubernetes",
+      "AWS",
+      "gRPC"
+    ],
+    "summary": "Backend specialist focused on building high-performance microservices and distributed systems.",
+    "education": [
+      "BS Information Systems, University of Washington"
+    ],
+    "previous_roles": [
+      {
+        "company": "StreamTech",
+        "title": "Senior Backend Engineer",
+        "years": "2"
+      },
+      {
+        "company": "API Services Corp",
+        "title": "Backend Developer",
+        "years": "3"
+      },
+      {
+        "company": "StartupLabs",
+        "title": "Junior Developer",
+        "years": "1"
+      }
+    ]
+  },
+  {
+    "id": "cand_003",
+    "name": "Carol Williams",
+    "email": "carol.williams@email.com",
+    "phone": "+1-555-0103",
+    "location": "New York, NY",
+    "current_title": "Frontend Engineer",
+    "experience_years": 5,
+    "skills": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Vue.js",
+      "HTML",
+      "CSS",
+      "TailwindCSS",
+      "Webpack"
+    ],
+    "summary": "Creative frontend engineer specializing in responsive design and modern web frameworks.",
+    "education": [
+      "BS Web Development, NYU"
+    ],
+    "previous_roles": [
+      {
+        "company": "DesignFlow Studios",
+        "title": "Senior Frontend Engineer",
+        "years": "2"
+      },
+      {
+        "company": "WebFirst Agency",
+        "title": "Frontend Developer",
+        "years": "2"
+      },
+      {
+        "company": "Digital Media Inc",
+        "title": "Junior Developer",
+        "years": "1"
+      }
+    ]
+  },
+  {
+    "id": "cand_004",
+    "name": "David Martinez",
+    "email": "david.martinez@email.com",
+    "phone": "+1-555-0104",
+    "location": "Austin, TX",
+    "current_title": "DevOps Engineer",
+    "experience_years": 7,
+    "skills": [
+      "Kubernetes",
+      "Docker",
+      "AWS",
+      "Terraform",
+      "CI/CD",
+      "Python",
+      "Bash",
+      "Linux"
+    ],
+    "summary": "Infrastructure and DevOps specialist with expertise in containerization and cloud automation.",
+    "education": [
+      "BS Computer Engineering, UT Austin"
+    ],
+    "previous_roles": [
+      {
+        "company": "CloudInfra Ltd",
+        "title": "Senior DevOps Engineer",
+        "years": "3"
+      },
+      {
+        "company": "SysAdmin Pro",
+        "title": "DevOps Engineer",
+        "years": "3"
+      },
+      {
+        "company": "TechOps Team",
+        "title": "Systems Administrator",
+        "years": "1"
+      }
+    ]
+  },
+  {
+    "id": "cand_005",
+    "name": "Emily Rodriguez",
+    "email": "emily.rodriguez@email.com",
+    "phone": "+1-555-0105",
+    "location": "Boston, MA",
+    "current_title": "Machine Learning Engineer",
+    "experience_years": 5,
+    "skills": [
+      "Python",
+      "Machine Learning",
+      "TensorFlow",
+      "PyTorch",
+      "Scikit-learn",
+      "SQL",
+      "Pandas",
+      "NumPy"
+    ],
+    "summary": "ML engineer focused on building and deploying production machine learning models.",
+    "education": [
+      "MS Data Science, MIT",
+      "BS Mathematics, Boston College"
+    ],
+    "previous_roles": [
+      {
+        "company": "AI Innovations",
+        "title": "ML Engineer",
+        "years": "2"
+      },
+      {
+        "company": "Data Analytics Co",
+        "title": "Data Scientist",
+        "years": "2"
+      },
+      {
+        "company": "Research Lab",
+        "title": "Research Associate",
+        "years": "1"
+      }
+    ]
+  },
+  {
+    "id": "cand_006",
+    "name": "Frank Smith",
+    "email": "frank.smith@email.com",
+    "phone": "+1-555-0106",
+    "location": "Chicago, IL",
+    "current_title": "Software Architect",
+    "experience_years": 12,
+    "skills": [
+      "Python",
+      "Java",
+      "C++",
+      "System Design",
+      "AWS",
+      "Microservices",
+      "REST",
+      "GraphQL"
+    ],
+    "summary": "Experienced architect with expertise in designing large-scale distributed systems.",
+    "education": [
+      "MS Computer Science, University of Illinois",
+      "BS Computer Engineering, Purdue"
+    ],
+    "previous_roles": [
+      {
+        "company": "Enterprise Tech Corp",
+        "title": "Principal Architect",
+        "years": "4"
+      },
+      {
+        "company": "Global Systems Inc",
+        "title": "Solutions Architect",
+        "years": "4"
+      },
+      {
+        "company": "Software Solutions Ltd",
+        "title": "Senior Engineer",
+        "years": "4"
+      }
+    ]
+  },
+  {
+    "id": "cand_007",
+    "name": "Grace Lee",
+    "email": "grace.lee@email.com",
+    "phone": "+1-555-0107",
+    "location": "Los Angeles, CA",
+    "current_title": "QA Engineer",
+    "experience_years": 4,
+    "skills": [
+      "Testing",
+      "Selenium",
+      "Python",
+      "JavaScript",
+      "Jest",
+      "CI/CD",
+      "Test Automation"
+    ],
+    "summary": "Quality assurance specialist with strong background in automated testing and QA best practices.",
+    "education": [
+      "BS Software Engineering, Cal State LA"
+    ],
+    "previous_roles": [
+      {
+        "company": "QA First Solutions",
+        "title": "Senior QA Engineer",
+        "years": "2"
+      },
+      {
+        "company": "TestAutomation Inc",
+        "title": "QA Engineer",
+        "years": "1.5"
+      },
+      {
+        "company": "Software Testing Co",
+        "title": "QA Analyst",
+        "years": "0.5"
+      }
+    ]
+  },
+  {
+    "id": "cand_008",
+    "name": "Henry Thompson",
+    "email": "henry.thompson@email.com",
+    "phone": "+1-555-0108",
+    "location": "Denver, CO",
+    "current_title": "Data Engineer",
+    "experience_years": 6,
+    "skills": [
+      "Python",
+      "SQL",
+      "Apache Spark",
+      "Hadoop",
+      "Airflow",
+      "PostgreSQL",
+      "Data Warehousing"
+    ],
+    "summary": "Data engineering specialist focused on building scalable data pipelines and analytics infrastructure.",
+    "education": [
+      "BS Data Science, University of Colorado",
+      "Bootcamp Certification - Data Engineering"
+    ],
+    "previous_roles": [
+      {
+        "company": "BigData Analytics",
+        "title": "Senior Data Engineer",
+        "years": "2"
+      },
+      {
+        "company": "DataPipeline Corp",
+        "title": "Data Engineer",
+        "years": "3"
+      },
+      {
+        "company": "Analytics Startup",
+        "title": "Junior Data Engineer",
+        "years": "1"
+      }
+    ]
+  },
+  {
+    "id": "cand_009",
+    "name": "Isabella Garcia",
+    "email": "isabella.garcia@email.com",
+    "phone": "+1-555-0109",
+    "location": "Miami, FL",
+    "current_title": "Product Manager",
+    "experience_years": 7,
+    "skills": [
+      "Product Strategy",
+      "Data Analysis",
+      "SQL",
+      "Python",
+      "Technical Leadership",
+      "User Research"
+    ],
+    "summary": "Results-driven PM with technical background and proven ability to deliver customer-centric products.",
+    "education": [
+      "MBA Technology Management, Florida State",
+      "BS Engineering, University of Miami"
+    ],
+    "previous_roles": [
+      {
+        "company": "Tech Innovation Labs",
+        "title": "Senior Product Manager",
+        "years": "2"
+      },
+      {
+        "company": "Digital Products Inc",
+        "title": "Product Manager",
+        "years": "3"
+      },
+      {
+        "company": "StartUp Ventures",
+        "title": "Product Associate",
+        "years": "2"
+      }
+    ]
+  },
+  {
+    "id": "cand_010",
+    "name": "James Wilson",
+    "email": "james.wilson@email.com",
+    "phone": "+1-555-0110",
+    "location": "Phoenix, AZ",
+    "current_title": "Junior Developer",
+    "experience_years": 2,
+    "skills": [
+      "JavaScript",
+      "React",
+      "HTML",
+      "CSS",
+      "Node.js",
+      "Git"
+    ],
+    "summary": "Enthusiastic junior developer eager to grow and take on more complex projects.",
+    "education": [
+      "Coding Bootcamp - Full Stack",
+      "Some College"
+    ],
+    "previous_roles": [
+      {
+        "company": "Web Development Agency",
+        "title": "Junior Frontend Developer",
+        "years": "2"
+      }
+    ]
+  },
+  {
+    "id": "cand_011",
+    "name": "Kimberly Davis",
+    "email": "kimberly.davis@email.com",
+    "phone": "+1-555-0111",
+    "location": "Portland, OR",
+    "current_title": "Full-Stack Developer",
+    "experience_years": 5,
+    "skills": [
+      "Python",
+      "JavaScript",
+      "Django",
+      "React",
+      "PostgreSQL",
+      "AWS",
+      "Docker"
+    ],
+    "summary": "Versatile full-stack developer experienced in building end-to-end web applications.",
+    "education": [
+      "BS Computer Science, Oregon State University"
+    ],
+    "previous_roles": [
+      {
+        "company": "Web Solutions Inc",
+        "title": "Senior Full-Stack Developer",
+        "years": "2"
+      },
+      {
+        "company": "Digital Ventures",
+        "title": "Full-Stack Developer",
+        "years": "2"
+      },
+      {
+        "company": "Agency Craft",
+        "title": "Junior Developer",
+        "years": "1"
+      }
+    ]
+  },
+  {
+    "id": "cand_012",
+    "name": "Michael Adams",
+    "email": "michael.adams@email.com",
+    "phone": "+1-555-0112",
+    "location": "Atlanta, GA",
+    "current_title": "Cloud Architect",
+    "experience_years": 9,
+    "skills": [
+      "AWS",
+      "Azure",
+      "Terraform",
+      "Kubernetes",
+      "System Architecture",
+      "Python",
+      "Java"
+    ],
+    "summary": "Cloud infrastructure specialist with extensive experience in multi-cloud solutions.",
+    "education": [
+      "MS Computer Science, Georgia Tech",
+      "BS Information Technology, Georgia State"
+    ],
+    "previous_roles": [
+      {
+        "company": "Enterprise Cloud Services",
+        "title": "Senior Cloud Architect",
+        "years": "3"
+      },
+      {
+        "company": "Infrastructure Solutions",
+        "title": "Cloud Engineer",
+        "years": "4"
+      },
+      {
+        "company": "IT Systems Corp",
+        "title": "Systems Administrator",
+        "years": "2"
+      }
+    ]
+  },
+  {
+    "id": "cand_616fc9d9",
+    "name": "SKILLS",
+    "email": "jagadeeshsiddani03@gmail.com",
+    "phone": "+91 9666977354",
+    "location": "Rajahmundry",
+    "current_title": "Software Developer",
+    "experience_years": 1,
+    "skills": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "Express",
+      "MongoDB",
+      "HTML",
+      "CSS",
+      "Tailwind",
+      "Bootstrap",
+      "AI"
+    ],
+    "summary": "JAGADEESH SIDDANI Email: jagadeeshsiddani03@gmail.com https://www.linkedin.com/in/jagadeesh-siddani-914a061b6/ Mobile: +91 9666977354 https://github.com/jagadeesh056 Location: Rajahmundry SKILLS \u2756 Languages: Python, JavaScript \u2756 Frontend: HTML, CSS, ...",
+    "education": [
+      "\u2756 BTECH | VR Siddhartha Engineering College | Vijayawada                                CGPA: 8.46   | (2019\u201322)"
+    ],
+    "previous_roles": []
+  },
+  {
+    "id": "cand_adc00c71",
+    "name": "SKILLS",
+    "email": "jagadeeshsiddani03@gmail.com",
+    "phone": "+91 9666977354",
+    "location": "Hyderabad",
+    "current_title": "Software Developer",
+    "experience_years": 1,
+    "skills": [
+      "Python",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "Express",
+      "FastAPI",
+      "MongoDB",
+      "HTML",
+      "CSS",
+      "Tailwind",
+      "Bootstrap",
+      "AI",
+      "Scikit-learn",
+      "LangChain"
+    ],
+    "summary": "JAGADEESH SIDDANI Email: jagadeeshsiddani03@gmail.com https://www.linkedin.com/in/jagadeesh-siddani-914a061b6/ Mobile: +91 9666977354 https://github.com/jagadeesh056 Location: Hyderabad SKILLS \u2756 Languages: Python, JavaScript \u2756 ML Libraries: LangChain...",
+    "education": [
+      "\u2756 BTECH | VR Siddhartha Engineering College | Vijayawada                           CGPA: 8.46   | (2019\u20132022)"
+    ],
+    "previous_roles": []
+  }
+]
